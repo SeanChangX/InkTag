@@ -1,0 +1,23 @@
+# Gradle / Android Studio
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Signing — never commit keys
+keystore.properties
+*.jks
+*.keystore
+
+# Vendor material used only for local verification (see docs/VERIFYING.md)
+/reference/
+
+.DS_Store
+
+# Verification tooling work dir (extracted vendor dex/.so, decompiled tables, raw goldens)
+/tools/.work/

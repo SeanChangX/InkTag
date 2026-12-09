@@ -1,0 +1,50 @@
+name: Bug report
+description: Something doesn't work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. English or Chinese are both fine.
+        If a transfer failed, the diagnostics log helps most: **Settings › Diagnostics › Share**.
+        The log contains no personal data or unlock codes.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: InkTag version
+      description: Settings › About
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: "Samsung Galaxy S25+, Android 16"
+    validations:
+      required: true
+  - type: dropdown
+    id: tag
+    attributes:
+      label: Tag model
+      options:
+        - 1.54″ four-colour (E0154A66)
+        - 1.54″ tri-colour L (HE0154203Y)
+        - 1.54″ tri-colour H (HINKE0154A07A1)
+        - 1.54″ black & white F (E0154A206)
+        - Not sure / not about a transfer
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Diagnostics log
+      description: Paste the shared log here, or attach it as a file.
+      render: text

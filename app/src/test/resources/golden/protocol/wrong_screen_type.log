@@ -1,0 +1,15 @@
+# scenario wrong_screen_type (vendor SDK, LaituShow 2.1.4)
+L start
+T connect 1
+T setTimeout 1 50
+> 5a04bcb1
+< 5a00544e45504456330000000000000000000000000000000000000000000000010605010020020001001432000019c8005014
+> 301800
+< 30304450303071544e45504430303033
+> 301c00
+< 41424300000000000000000000000000
+L screenType HE0154203Y
+L fail CommonError | the tag is a different model | the tag is a different model | driver_err_common_suggest
+T resetTimeouts
+T reconnect
+L complete

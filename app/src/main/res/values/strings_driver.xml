@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- InkTag driver strings (ported from the vendor SDK driver_* resources; prefixed drv_). -->
+<resources>
+    <string name="drv_app_send_image_failed">refresh failed</string>
+    <string name="drv_driver_base_info_reading">Reading support data…</string>
+    <string name="drv_driver_ble_connecting">Connecting to the tag…</string>
+    <string name="drv_driver_cancelled">Canceled</string>
+    <string name="drv_driver_device_not_ready">Device not ready</string>
+    <string name="drv_driver_eeprom_identical">Identical data on EEPROM. Refresh now…</string>
+    <string name="drv_driver_eeprom_too_small">EEPROM too small for data transfer</string>
+    <string name="drv_driver_eeprom_transfer_done">Saved to the tag. Tap again to refresh the display</string>
+    <string name="drv_driver_energy_enough">You can remove the phone</string>
+    <string name="drv_driver_err_ble_init_address_get_fail">Failed to retrieve support data</string>
+    <string name="drv_driver_err_ble_init_fail">Couldn\'t start the tag. Please try again</string>
+    <string name="drv_driver_err_ble_not_available">Bluetooth isn\'t available. Use NFC instead</string>
+    <string name="drv_driver_err_can_not_measure_signal">Device does not support signal measurement</string>
+    <string name="drv_driver_err_common_suggest">Lift your phone away and try again</string>
+    <string name="drv_driver_err_connect_error">Connection error. Lift your phone away and try again</string>
+    <string name="drv_driver_err_device_info_read_fail">Could not retrieve device info</string>
+    <string name="drv_driver_err_packet_loss">Some data was lost. Lift your phone away and try again</string>
+    <string name="drv_driver_err_packet_repeat">Some data arrived twice. Lift your phone away and try again</string>
+    <string name="drv_driver_err_tag_loss">Signal lost. Move the phone slowly to find a better spot</string>
+    <string name="drv_driver_pwd_checking">Verifying password…</string>
+    <string name="drv_driver_screen_refreshing">Refreshing…</string>
+    <string name="drv_driver_use_eeprom">Using EEPROM for data transfer</string>
+    <string name="drv_waiting_charge">Refreshing the display. Keep still…</string>
+    <string name="drv_refreshing_energy" formatted="true">%1$s Energy: %2$d%%</string>
+</resources>

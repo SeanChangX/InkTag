@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- InkTag driver strings (ported from the vendor SDK driver_* resources; prefixed drv_). -->
+<resources>
+    <string name="drv_app_send_image_failed">刷新失敗</string>
+    <string name="drv_driver_base_info_reading">正在讀取基礎資料…</string>
+    <string name="drv_driver_ble_connecting">裝置準備中…</string>
+    <string name="drv_driver_cancelled">已取消</string>
+    <string name="drv_driver_device_not_ready">裝置尚未就緒</string>
+    <string name="drv_driver_eeprom_identical">已有相同資料，開始刷新…</string>
+    <string name="drv_driver_eeprom_too_small">EEPROM 容量太小，改用 EPD 直接傳輸</string>
+    <string name="drv_driver_eeprom_transfer_done">寫入完成。請移開手機後再次感應以啟動刷新。</string>
+    <string name="drv_driver_energy_enough">可以移開手機了</string>
+    <string name="drv_driver_err_ble_init_address_get_fail">無法取得基礎資料</string>
+    <string name="drv_driver_err_ble_init_fail">裝置準備失敗，請再試一次</string>
+    <string name="drv_driver_err_ble_not_available">藍牙無法使用，請改用 NFC 傳送圖片</string>
+    <string name="drv_driver_err_can_not_measure_signal">裝置不支援訊號量測</string>
+    <string name="drv_driver_err_common_suggest">請移開手機後再試一次</string>
+    <string name="drv_driver_err_connect_error">連線錯誤，請移開手機後再試一次</string>
+    <string name="drv_driver_err_device_info_read_fail">無法取得裝置資訊</string>
+    <string name="drv_driver_err_packet_loss">封包遺失，請移開手機後再試一次</string>
+    <string name="drv_driver_err_packet_repeat">封包重複，請移開手機後再試一次</string>
+    <string name="drv_driver_err_tag_loss">訊號中斷，請找訊號更好的位置</string>
+    <string name="drv_driver_pwd_checking">正在驗證密碼…</string>
+    <string name="drv_driver_screen_refreshing">螢幕刷新中…</string>
+    <string name="drv_driver_use_eeprom">使用 EEPROM 中轉傳輸</string>
+    <string name="drv_waiting_charge">螢幕刷新中，請保持不動…</string>
+    <string name="drv_refreshing_energy" formatted="true">%1$s 能量：%2$d%%</string>
+</resources>
